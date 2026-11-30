@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: "Fraunces";
+      src: url("fonts/Fraunces-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Outfit";
+      src: url("fonts/Outfit-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 1200px;
+      height: 630px;
+      background: #121410;
+      overflow: hidden;
+    }
+    .stage {
+      width: 1200px;
+      height: 630px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #121410;
+    }
+    .lockup {
+      display: flex;
+      align-items: center;
+      gap: 64px;
+    }
+    .door {
+      width: 148px;
+      height: 292px;
+      background: #1c1f18;
+      border-radius: 4px;
+      position: relative;
+      flex: none;
+    }
+    .lamp {
+      position: absolute;
+      top: 28px;
+      left: 22px;
+      width: 104px;
+      height: 10px;
+      border-radius: 1px;
+      background: #d6f25c;
+    }
+    .dot {
+      position: absolute;
+      left: 66px;
+      bottom: 64px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #e23d2b;
+    }
+    .type {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    h1 {
+      font-family: "Fraunces", serif;
+      font-weight: 400;
+      font-size: 176px;
+      line-height: 0.82;
+      letter-spacing: -0.045em;
+      color: #eceae2;
+    }
+    p {
+      margin-top: 28px;
+      font-family: "Outfit", sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 1;
+      letter-spacing: 0.34em;
+      color: #9a9b90;
+      padding-left: 0.34em;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="lockup">
+      <div class="door" aria-hidden="true">
+        <div class="lamp"></div>
+        <div class="dot"></div>
+      </div>
+      <div class="type">
+        <h1 id="title">BOOTH</h1>
+        <p id="tag">LOCAL-FIRST STUDIO</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

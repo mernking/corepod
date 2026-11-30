@@ -1,0 +1,1 @@
+/workspace/booth/target/wasm32-unknown-unknown/release/libbooth.rlib: /workspace/booth/src/../../public/fonts/Fraunces-Regular.ttf /workspace/booth/src/../../public/fonts/Outfit-Regular.ttf /workspace/booth/src/lib.rs /workspace/booth/src/link.rs /workspace/booth/src/proto.rs /workspace/booth/src/studio.rs /workspace/booth/src/wav.rs

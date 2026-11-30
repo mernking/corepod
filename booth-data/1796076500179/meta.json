@@ -1,0 +1,27 @@
+{
+  "id": "1796076500179",
+  "started_unix_ms": 1796076500179,
+  "duration_ms": 1854,
+  "sample_rate": 48000,
+  "live": false,
+  "tracks": [
+    {
+      "id": "mix",
+      "name": "Mix",
+      "role": "mix",
+      "file": "mix.wav"
+    },
+    {
+      "id": "p2",
+      "name": "Ada",
+      "role": "host",
+      "file": "p2.wav"
+    },
+    {
+      "id": "p1",
+      "name": "Alex",
+      "role": "guest",
+      "file": "p1.wav"
+    }
+  ]
+}

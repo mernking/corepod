@@ -1,0 +1,12 @@
+/workspace/booth/target/wasm32-unknown-unknown/release/deps/ecolor-78ef8ffc7c7cc3d6.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/color32.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva_gamma.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/rgba.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hex_color_runtime.rs
+
+/workspace/booth/target/wasm32-unknown-unknown/release/deps/libecolor-78ef8ffc7c7cc3d6.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/color32.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva_gamma.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/rgba.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hex_color_runtime.rs
+
+/workspace/booth/target/wasm32-unknown-unknown/release/deps/libecolor-78ef8ffc7c7cc3d6.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/color32.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva_gamma.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/rgba.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hex_color_runtime.rs
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/color32.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva_gamma.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hsva.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/rgba.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ecolor-0.33.3/src/hex_color_runtime.rs:
