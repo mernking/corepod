@@ -1,4 +1,6 @@
 node_modules/
+dist/
+screenshots/
 .project_id
 .github_repo
 .env

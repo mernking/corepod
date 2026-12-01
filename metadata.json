@@ -1,0 +1,5 @@
+{
+  "name": "Booth",
+  "description": "Multi-host video & voice recording studio with DaVinci-style editing and separate stem export.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
